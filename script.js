@@ -1,13 +1,28 @@
 
-// Select all navigation links
-const navLinks = document.querySelectorAll(".nav-links a");
+// Find all hotbar slots
+const slots = document.querySelectorAll(".slot");
 
-// Add click behavior
-navLinks.forEach(function(link) {
+// Loop through every slot
+slots.forEach(function(slot) {
 
-    link.addEventListener("click", function() {
+    // Listen for a click
+    slot.addEventListener("click", function() {
 
-        console.log("Navigating to: " + link.textContent);
+        // Remove selected style from all slots
+        slots.forEach(function(item) {
+            item.classList.remove("selected");
+        });
+
+        // Select the clicked slot
+        slot.classList.add("selected");
+
+        // Read the destination from HTML
+        const target = slot.dataset.target;
+
+        // Find the section and scroll to it
+        document.getElementById(target).scrollIntoView({
+            behavior: "smooth"
+        });
 
     });
 

@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TARO's Minecraft-inspired IT student portfolio: programming, projects, technology, and learning journey.">
+    <meta name="theme-color" content="#080f20">
+    <title>TARO | My Portfolio</title>
+    <link rel="stylesheet" href="TARO.css">
+    <!-- Devicon supplies recognizable programming and technology logos. -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#home" class="logo" aria-label="TARO home">TARO<span>.</span></a>
+
+        <div class="nav-actions">
+            <button id="themeToggle" class="theme-btn" type="button" aria-pressed="false">
+                ☀️ Light Mode
+            </button>
+            <button id="contactBtn" class="contact-nav" type="button">
+                Contact Me
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="welcome">WELCOME TO MY WORLD</p>
+                <h1>AN IT GUY.<br>IN THIS <span>AI ERA.</span></h1>
+                <p class="hero-description">
+                    Exploring technology, learning how things work,
+                    and building my own digital world — one project at a time.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="hero-btn">Explore My Projects ↓</a>
+                    <a href="#about" class="hero-btn hero-btn-outline">About Me</a>
+                </div>
+                <div class="hero-mini-stats" aria-label="Portfolio highlights">
+                    <div><strong>01</strong><span>PLAYER</span></div>
+                    <div><strong>∞</strong><span>IDEAS</span></div>
+                    <div><strong>24/7</strong><span>LEARNING</span></div>
+                </div>
+            </div>
+
+            <!-- MINECRAFT SCENE -->
+            <div class="minecraft-scene" role="img" aria-label="A pixel-inspired mountain landscape that changes from night to morning with the theme toggle">
+                <div class="stars" aria-hidden="true">
+                    <span>✦</span><span>✧</span><span>✦</span><span>✧</span>
+                    <span>✦</span><span>✧</span><span>✦</span>
+                </div>
+                <div class="moon" aria-hidden="true"></div>
+                <div class="cloud cloud-one" aria-hidden="true"></div>
+                <div class="cloud cloud-two" aria-hidden="true"></div>
+                <div class="mountain mountain-back" aria-hidden="true"></div>
+                <div class="mountain mountain-middle" aria-hidden="true"></div>
+                <div class="mountain mountain-front" aria-hidden="true"></div>
+                <div class="tree tree-one" aria-hidden="true"><div class="tree-top"></div><div class="tree-trunk"></div></div>
+                <div class="tree tree-two" aria-hidden="true"><div class="tree-top"></div><div class="tree-trunk"></div></div>
+                <div class="ground" aria-hidden="true"></div>
+                <div class="scene-label">TARO WORLD</div>
+            </div>
+        </section>
+
+        <!-- MINECRAFT HOTBAR -->
+        <nav class="hotbar" aria-label="Main sections">
+            <a href="#home" class="hotbar-item"><span aria-hidden="true">🏠</span><small>Home</small></a>
+            <a href="#about" class="hotbar-item"><span aria-hidden="true">👤</span><small>About</small></a>
+            <a href="#skills" class="hotbar-item"><span aria-hidden="true">⚔️</span><small>Skills</small></a>
+            <a href="#subjects" class="hotbar-item"><span aria-hidden="true">📚</span><small>Studies</small></a>
+            <a href="#projects" class="hotbar-item"><span aria-hidden="true">📦</span><small>Projects</small></a>
+            <a href="#contact" class="hotbar-item"><span aria-hidden="true">📩</span><small>Contact</small></a>
+        </nav>
+
+        <!-- ABOUT -->
+        <section id="about" class="section">
+            <div class="section-heading">
+                <p class="section-label">PLAYER PROFILE</p>
+                <h2>About <span>Me</span></h2>
+                <p class="section-subtitle">A little introduction from my corner of the digital world.</p>
+            </div>
+
+            <div class="profile-card">
+                <div class="profile-image">
+                    <!-- Keep your photo in this folder and name it exactly: my photo.jpg -->
+                    <img src="my photo.jpg" alt="TARO profile photo" loading="lazy">
+                </div>
+                <div class="profile-info">
+                    <p class="profile-level">LEVEL 02 • IT STUDENT</p>
+                    <h3>TARO</h3>
+                    <h4>IT Student &amp; Future ICE TEA GUY.</h4>
+                    <p>
+                        Hello! I'm an Information Technology student in Cambodia.
+                        I enjoy learning programming, understanding computer systems,
+                        solving technical problems, and turning ideas into useful projects.
+                        I'm still growing my skills, and every project gives me new XP.
+                    </p>
+                    <div class="profile-details">
+                        <p>📍 <strong>Location:</strong> Phnom Penh, Cambodia</p>
+                        <p>🎓 <strong>Education:</strong> Information Technology — RUPP</p>
+                        <p>💻 <strong>Interests:</strong> Coding, IT, networking &amp; technology</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROGRAMMING & TECHNOLOGY SKILLS -->
+        <section id="skills" class="section skills-section">
+            <div class="section-heading">
+                <p class="section-label">MY INVENTORY</p>
+                <h2>Languages &amp; <span>Technologies</span></h2>
+                <p class="section-subtitle">The tools and languages I've studied, practiced, or used in projects.</p>
+            </div>
+
+            <div class="skill-category">
+                <div class="skill-category-heading">
+                    <h3>Programming &amp; Web Languages</h3>
+                    <span>CODE COLLECTION</span>
+                </div>
+                <div class="skills-grid logo-skills">
+                    <article class="skill-card logo-skill-card">
+                        <i class="devicon-c-plain colored" role="img" aria-label="C logo"></i>
+                        <h3>C</h3><p>Programming fundamentals</p><small class="skill-status">Studied</small>
+                    </article>
+                    <article class="skill-card logo-skill-card">
+                        <i class="devicon-cplusplus-plain colored" role="img" aria-label="C++ logo"></i>
+                        <h3>C++</h3><p>Programming &amp; data structures</p><small class="skill-status">Studied / Practicing</small>
+                    </article>
+                    <article class="skill-card logo-skill-card">
+                        <i class="devicon-csharp-plain colored" role="img" aria-label="C sharp logo"></i>
+                        <h3>C#</h3><p>Basic application development</p><small class="skill-status">Learning</small>
+                    </article>
+                    <article class="skill-card logo-skill-card">
+                        <i class="devicon-java-plain colored" role="img" aria-label="Java logo"></i>
+                        <h3>Java</h3><p>Programming &amp; OOP basics</p><small class="skill-status">Learning</small>
+                    </article>
+                    <article class="skill-card logo-skill-card">
+                        <i class="devicon-python-plain colored" role="img" aria-label="Python logo"></i>
+                        <h3>Python</h3><p>Programming &amp; CSV practice</p><small class="skill-status">Learning</small>
+                    </article>
+                    <article class="skill-card logo-skill-card">
+                        <i class="devicon-javascript-plain colored" role="img" aria-label="JavaScript logo"></i>
+                        <h3>JavaScript</h3><p>Interactive web pages</p><small class="skill-status">Practicing</small>
+                    </article>
+                    <article class="skill-card logo-skill-card">
+                        <i class="devicon-html5-plain colored" role="img" aria-label="HTML5 logo"></i>
+                        <h3>HTML5</h3><p>Web page structure</p><small class="skill-status">Practicing</small>
+                    </article>
+                    <article class="skill-card logo-skill-card">
+                        <i class="devicon-css3-plain colored" role="img" aria-label="CSS3 logo"></i>
+                        <h3>CSS3</h3><p>Web styling &amp; layouts</p><small class="skill-status">Practicing</small>
+                    </article>
+                    <article class="skill-card logo-skill-card">
+                        <i class="devicon-php-plain colored" role="img" aria-label="PHP logo"></i>
+                        <h3>PHP</h3><p>Server-side web development</p><small class="skill-status">Project practice</small>
+                    </article>
+                </div>
+            </div>
+
+            <div class="skill-category tools-category">
+                <div class="skill-category-heading">
+                    <h3>Tools &amp; Platforms</h3>
+                    <span>MY TOOLBOX</span>
+                </div>
+                <div class="tool-logo-grid">
+                    <div class="tool-logo-item"><i class="devicon-vscode-plain colored" role="img" aria-label="Visual Studio Code logo"></i><span>VS Code</span></div>
+                    <div class="tool-logo-item"><i class="devicon-github-original" role="img" aria-label="GitHub logo"></i><span>GitHub</span></div>
+                    <div class="tool-logo-item"><i class="devicon-mysql-plain colored" role="img" aria-label="MySQL logo"></i><span>MySQL</span></div>
+                    <div class="tool-logo-item"><i class="devicon-arduino-plain colored" role="img" aria-label="Arduino logo"></i><span>Arduino IDE</span></div>
+                    <div class="tool-logo-item"><i class="devicon-git-plain colored" role="img" aria-label="Git logo"></i><span>Git</span></div>
+                    <div class="tool-logo-item"><i class="devicon-dotnetcore-plain colored" role="img" aria-label=".NET logo"></i><span>.NET</span></div>
+                </div>
+                <p class="tools-note">Also practiced with XAMPP, ESP32 boards, and networking lab tools.</p>
+            </div>
+        </section>
+
+        <!-- IT SUBJECTS -->
+        <section id="subjects" class="section subjects-section">
+            <div class="section-heading">
+                <p class="section-label">KNOWLEDGE UNLOCKED</p>
+                <h2>What I've <span>Studied</span></h2>
+                <p class="section-subtitle">Topics from my IT learning journey at university and through practice.</p>
+            </div>
+
+            <div class="subjects-grid">
+                <article class="subject-card">
+                    <div class="subject-number">01</div>
+                    <h3>Data Structures &amp; Algorithms</h3>
+                    <p>Arrays, linked lists, stacks, queues, trees, sorting, searching, DFS, BFS, and Big-O basics.</p>
+                </article>
+                <article class="subject-card">
+                    <div class="subject-number">02</div>
+                    <h3>Object-Oriented Programming</h3>
+                    <p>Classes, objects, constructors, access modifiers, inheritance, and polymorphism.</p>
+                </article>
+                <article class="subject-card">
+                    <div class="subject-number">03</div>
+                    <h3>Database Management</h3>
+                    <p>SQL concepts, MySQL, tables, records, and basic data operations.</p>
+                </article>
+                <article class="subject-card">
+                    <div class="subject-number">04</div>
+                    <h3>Computer Networking</h3>
+                    <p>IP addressing, subnetting, VLSM, network devices, and basic configuration.</p>
+                </article>
+                <article class="subject-card">
+                    <div class="subject-number">05</div>
+                    <h3>Web Development</h3>
+                    <p>HTML, CSS, JavaScript, responsive layouts, and connecting front-end pages with back-end logic.</p>
+                </article>
+                <article class="subject-card">
+                    <div class="subject-number">06</div>
+                    <h3>Internet of Things</h3>
+                    <p>ESP32, sensors, buttons, LCD displays, servo motors, GPS modules, and Arduino programming.</p>
+                </article>
+                <article class="subject-card">
+                    <div class="subject-number">07</div>
+                    <h3>Statistics &amp; Probability</h3>
+                    <p>Working with data, probability, percentages, and basic statistical concepts.</p>
+                </article>
+                <article class="subject-card">
+                    <div class="subject-number">08</div>
+                    <h3>IT Support &amp; Troubleshooting</h3>
+                    <p>Computer setup, hardware checks, software installation, and basic technical support.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="section">
+            <div class="section-heading">
+                <p class="section-label">MY BUILDS</p>
+                <h2>My <span>Projects</span></h2>
+                <p class="section-subtitle">A few projects that connect what I learn with what I build.</p>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-visual project-web-visual">
+                        <span class="project-index">WORLD 01</span>
+                        <div class="project-logo-row" aria-label="HTML CSS and JavaScript logos">
+                            <i class="devicon-html5-plain colored"></i>
+                            <i class="devicon-css3-plain colored"></i>
+                            <i class="devicon-javascript-plain colored"></i>
+                        </div>
+                        <span class="project-visual-caption">MY DIGITAL WORLD</span>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-type">WEB DEVELOPMENT</p>
+                        <h3>Personal Portfolio</h3>
+                        <p>A Minecraft-inspired portfolio introducing my background, skills, studies, and IT journey. Includes dark and morning themes.</p>
+                        <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                        <a href="#contact" class="project-link">Ask about this project →</a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-visual project-pos-visual">
+                        <span class="project-index">WORLD 02</span>
+                        <div class="project-logo-row" aria-label="PHP MySQL and JavaScript logos">
+                            <i class="devicon-php-plain colored"></i>
+                            <i class="devicon-mysql-plain colored"></i>
+                            <i class="devicon-javascript-plain colored"></i>
+                        </div>
+                        <span class="project-visual-caption">RESTAURANT POS</span>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-type">WEB APPLICATION</p>
+                        <h3>Bun Dau POS</h3>
+                        <p>A local restaurant point-of-sale system for products, orders, receipts, sales reports, and USD/KHR currency handling.</p>
+                        <div class="project-tags"><span>PHP</span><span>MySQL</span><span>JavaScript</span></div>
+                        <a href="#contact" class="project-link">Ask about this project →</a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-visual project-iot-visual">
+                        <span class="project-index">WORLD 03</span>
+                        <div class="project-logo-row" aria-label="Arduino and C++ logos">
+                            <i class="devicon-arduino-plain colored"></i>
+                            <i class="devicon-cplusplus-plain colored"></i>
+                        </div>
+                        <span class="project-visual-caption">SMART TRANSPORT</span>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-type">INTERNET OF THINGS</p>
+                        <h3>Smart Public Transport</h3>
+                        <p>An ESP32-based class project exploring passenger counting and smart transport features using sensors, an LCD, servo, buzzer, and GPS.</p>
+                        <div class="project-tags"><span>ESP32</span><span>C++</span><span>Arduino</span><span>IoT</span></div>
+                        <a href="#contact" class="project-link">Ask about this project →</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="section contact-section">
+            <div class="section-heading">
+                <p class="section-label">LET'S CONNECT</p>
+                <h2>Get In <span>Touch</span></h2>
+            </div>
+            <p>Have an idea, project, or opportunity? Feel free to contact me!</p>
+            <button class="hero-btn" id="contactBtnBottom" type="button">Contact Me ✉</button>
+        </section>
+    </main>
+
+    <!-- CONTACT POPUP: replace the sample contact details before publishing. -->
+    <div class="popup-overlay" id="contactPopup" aria-hidden="true">
+        <div class="popup-box" role="dialog" aria-modal="true" aria-labelledby="contactPopupTitle">
+            <button class="popup-close" id="closePopup" type="button" aria-label="Close contact window">✕</button>
+            <p class="section-label">CONTACT PLAYER</p>
+            <h2 id="contactPopupTitle">Let's <span>Connect!</span></h2>
+            <p class="popup-description">Choose your preferred way to contact me.</p>
+
+            <a class="contact-option" href="tel:+855XXXXXXXX">
+                <span class="contact-option-icon" aria-hidden="true">📞</span>
+                <span><strong>Phone</strong><small>+855 XX XXX XXX</small></span>
+            </a>
+            <a class="contact-option" href="mailto:yourname@gmail.com">
+                <span class="contact-option-icon" aria-hidden="true">📧</span>
+                <span><strong>Gmail</strong><small>yourname@gmail.com</small></span>
+            </a>
+            <a class="contact-option" href="https://t.me/yourusername" target="_blank" rel="noopener noreferrer">
+                <span class="contact-option-icon" aria-hidden="true">✈️</span>
+                <span><strong>Telegram</strong><small>@yourusername</small></span>
+            </a>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>© <span id="year"></span> TARO. Built with 💙 and creativity.</p>
+        <p>EXPLORE • CREATE • LEVEL UP</p>
+    </footer>
+</body>
+</html>
